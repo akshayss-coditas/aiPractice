@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .action_items_state.json
+.actiontrack_state.json
 notes (1).zip
